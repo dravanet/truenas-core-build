@@ -38,6 +38,7 @@ kernel_config = "${PROFILE_ROOT}/kernel/TRUENAS.amd64"
 
 kernel_modules = [
     "autofs",
+    "aq",
     "bnxt",
     "cc",
     "cfiscsi",
